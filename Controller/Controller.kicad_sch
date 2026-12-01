@@ -4133,6 +4133,12 @@
 		(uuid "33944ece-e347-44db-9e05-51eab52b61ab")
 	)
 	(junction
+		(at 232.41 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34660be5-9441-4a62-ba93-1b23490ffd3d")
+	)
+	(junction
 		(at 224.79 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4142,7 +4148,7 @@
 		(at 224.79 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "6b511904-c4d1-4c83-ad5e-6346e0509508")
+		(uuid "4861d48d-b161-4b08-928a-40a58a9e8c0e")
 	)
 	(junction
 		(at 200.66 59.69)
@@ -4458,7 +4464,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 99.06) (xy 224.79 99.06)
+			(xy 233.68 99.06) (xy 232.41 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4565,6 +4571,16 @@
 			(type default)
 		)
 		(uuid "69422bbc-1db9-4748-8418-3f7f67670e49")
+	)
+	(wire
+		(pts
+			(xy 232.41 99.06) (xy 224.79 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "831b8efa-40a5-46b1-8377-667156a098dd")
 	)
 	(wire
 		(pts
@@ -7380,7 +7396,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 226.06 99.06 270)
+		(at 233.68 99.06 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7391,7 +7407,7 @@
 		(fields_autoplaced yes)
 		(uuid "56caa374-eb76-4dca-9437-62092c72c97c")
 		(property "Reference" "#PWR01"
-			(at 222.25 99.06 0)
+			(at 229.87 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7402,7 +7418,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 229.87 99.0599 90)
+			(at 237.49 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7413,7 +7429,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 226.06 99.06 0)
+			(at 233.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7424,7 +7440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 99.06 0)
+			(at 233.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7435,7 +7451,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 226.06 99.06 0)
+			(at 233.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9866,6 +9882,84 @@
 			(project "Controller"
 				(path "/c400b8bd-292b-4dfa-ab7d-beb399d8355c"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 232.41 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a2ff7b39-9736-464f-bbfc-792c6e7eecfc")
+		(property "Reference" "#PWR044"
+			(at 232.41 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 232.41 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 232.41 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e616aec4-1368-4568-8524-0dfc5aae5b68")
+		)
+		(instances
+			(project "Controller"
+				(path "/c400b8bd-292b-4dfa-ab7d-beb399d8355c"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
