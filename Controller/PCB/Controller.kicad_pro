@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "items_not_allowed|143500000|20750000|a44330a2-fd5a-4b3d-969c-56235335b768|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -280,7 +275,7 @@
   "erc": {
     "erc_exclusions": [
       [
-        "pin_to_pin|1231900|1066800|7eafdb68-cd51-4236-9310-216ad1438f82|980f55c1-9d78-41aa-9601-6d610317c031|/c400b8bd-292b-4dfa-ab7d-beb399d8355c|/c400b8bd-292b-4dfa-ab7d-beb399d8355c|/c400b8bd-292b-4dfa-ab7d-beb399d8355c",
+        "pin_to_pin|2476500|1130300|980f55c1-9d78-41aa-9601-6d610317c031|1ed31184-729c-4bf4-8fd6-741fdc793897|/c400b8bd-292b-4dfa-ab7d-beb399d8355c|/c400b8bd-292b-4dfa-ab7d-beb399d8355c|/c400b8bd-292b-4dfa-ab7d-beb399d8355c",
         ""
       ]
     ],
@@ -700,7 +695,7 @@
         "uuid": "c400b8bd-292b-4dfa-ab7d-beb399d8355c"
       }
     ],
-    "used_designators": "U1-4,J1-5,#FLG1-4,BTN_DWN1,R1-5,BOOT1,SW1-13,H1-4,#PWR1-44,C1-8,BTN_A1,BTN_B1,BTN_ESC1,BTN_LEFT1,BTN_RIGHT1,BTN_UP1,BTN_X1,MAIN1,Reset1",
+    "used_designators": "U1-5,J1-5,#FLG1-5,BTN_DWN1,R1-10,BOOT1,SW1-13,H1-4,#PWR1-52,C1-8,BTN_A1,BTN_B1,BTN_ESC1,BTN_LEFT1,BTN_RIGHT1,BTN_UP1,BTN_X1,MAIN1,Reset1,D1-3,Q1-2,F1",
     "variants": []
   },
   "sheets": [
